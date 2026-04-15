@@ -39,7 +39,6 @@
                         <i class="bi bi-gear me-0"></i> Logout
                     </button>
                 </form>
-
             </li>
 
         </ul>
